@@ -1,7 +1,7 @@
 <!-- QUOTE-START -->
-> *"When to use iterative development? You should use iterative development only on projects that you want to succeed."*
+> *"First, solve the problem. Then, write the code."*
 >
-> — **Martin Fowler**
+> — **John Johnson**
 <!-- QUOTE-END -->
 
 ## 👋 Welcome, I'm kusuri12
