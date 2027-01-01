@@ -1,7 +1,7 @@
 <!-- QUOTE-START -->
-> *"Code is like humor. When you have to explain it, it's bad."*
+> *"When to use iterative development? You should use iterative development only on projects that you want to succeed."*
 >
-> — **Cory House**
+> — **Martin Fowler**
 <!-- QUOTE-END -->
 
 ## 👋 Welcome, I'm kusuri12
